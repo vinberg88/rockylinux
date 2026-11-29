@@ -1,4 +1,4 @@
-# Rocky Liunux for WSL. Build Desktop Via Windows 11 and WSL.
+# Rocky Liunux 10. Build Desktop Via Windows 11 and WSL.
 
 Build Desktop for Rocky Linux and WSL and Windows 11. We post so you can build KDE, Mate and GNOME.
 
