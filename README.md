@@ -13,7 +13,7 @@ Build Desktop for Rocky Linux and WSL and Windows 11. We post so you can build K
 
 RockyLINUX 10.3 and MATGE Deskop for WSL.
 
-How to install MATE desktop via Rockylinux 10 - https://github.com/vinberg88/rockylinux/blob/main/RockyLinux10-MATE.txt
+MATE desktop via Rockylinux - https://github.com/vinberg88/rockylinux/blob/main/RockyLinux10-MATE.txt
 
 How to install MATE desktop via Rockylinux 10 for WSL - MOVIE via YouTUBE
 Comming Sone...
