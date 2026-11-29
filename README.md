@@ -1,4 +1,4 @@
-# Rocky Liunux for WSL. Build Desktop Via Windows 11.
+# Rocky Liunux for WSL. Build Desktop Via Windows 11 and WSL.
 
 Build Desktop for Rocky Linux and WSL and Windows 11. We post so you can build KDE, Mate and GNOME.
 
@@ -8,6 +8,29 @@ Build Desktop for Rocky Linux and WSL and Windows 11. We post so you can build K
 <a href="https://github.com/vinberg88/rockylinux/releases">
 <img width="705" height="150" alt="rockylinux" src="https://github.com/user-attachments/assets/9dca9605-038d-4d24-a71c-0135228cea95" />
 </p>
+
+---
+
+RockyLINUX 10.3 and MATGE Deskop for WSL.
+
+How to install MATE desktop via Rockylinux 10 for WSL - TEXT via GiThub
+
+How to install MATE desktop via Rockylinux 10 for WSL - MOVIE via YouTUBE
+Comming Sone...
+
+
+
+About RockyLinux 10 - https://rockylinux.org - 2026
+
+Rocky Linux is an open-source enterprise operating system designed to be 100% bug-for-bug compatible with Red
+Hat Enterprise Linux®. It is under intensive development by the community. Rocky Linux rebuilds sources directly
+from RHEL®, so you can bet your best dollar that you'll have a super stable experience, no matter the use-case.
+
+About MATE Desktop - https://mate-desktop.org - 2026
+
+The MATE Desktop Environment is the continuation of GNOME 2 It provides an intuitive and attractive desktop
+environment using traditional metaphors for Linux and other Unix-like operating systems. MATE is under
+active development to add support for new technologies while preserving a traditional desktop experience
 
 ---
 
