@@ -1,0 +1,446 @@
+Rockylinux 10 and MATE desktop - WSL - How to install Rockylinux and Mate via Windows - X410 - WSL - Linux - 2026
+
+How to install MATE desktop via Rockylinux 10 for WSL - TEXT via GiThub
+Comming Sone...
+
+How to install MATE desktop via Rockylinux 10 for WSL - MOVIE via YouTUBE
+Comming Sone...
+
+                                      OS: Rocky Linux 10.3 (Red Quartz) x86_64
+          __wgliliiligw_,     
+       _williiiiiiliilililw,          THANKS FOR TESTING MATE AND ROCKYLINUX 10 FOR WSL - 2026 ❤️
+     _%iiiiiilililiiiiiiiiiii_
+   .Qliiiililiiiiiiililililiilm.      Media: Mattias Vinberg - Stockholm / Sweden - 2026
+  _iiiiiliiiiiililiiiiiiiiiiliil,
+ .lililiiilililiiiilililililiiiii,    LINUX DESKTOP: MATE DESKTOP VIA WSL - RockyLinux 10.3
+_liiiiiiliiiiiiiliiiiiF{iiiiiilili,  
+jliililiiilililiiili@`  ~ililiiiiiL   Host: Windows Subsystem for Linux - rocky (3.0.5.0)
+iiiliiiiliiiiiiili>`      ~liililii   
+liliiiliiilililii`         -9liiiil   Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+iiiiiliiliiiiii~             "4lili   
+4ililiiiiilil~|      -w,       )4lf   WM: WSLg WSLg: 1.0.79 - MATE desktop
+-liiiiililiF'       _liig,       )'  
+ )iiiliii@`       _QIililig,          FIND ME ON GITHUB: - https://github.com/vinberg88
+  )iiii>`       .Qliliiiililw        
+   )<>~       .mliiiiiliiiiiil,       OS: Windows 11 Pro for Workstations Insider Preview (26H2) x86_64
+            _gllilililiililii~        
+           giliiiiiiiiiiiiT`          Mail: vinberg@duck.com
+          -^~$ililili@~~'
+                                     Download Rocklinux 10 here: https://rockylinux.org/download
+
+
+TOOLS THAT I USE FOR ROCKYLINUX 10 AND WSL - WINDOWS 11 - MATE DESKTOP - 2026
+
+X410 - X Server for Windows 11. Find it in Micorsoft store. 
+https://apps.microsoft.com/detail/9pm8lp83g3l3?hl=en-US&gl=US
+
+Raft WSL is a powerful tool for managing Linux (WSL) distribution.
+https://apps.microsoft.com/detail/9msmjqd017x7?hl=en-US&gl=US
+
+FREE TOOL LIKE RAFT WSL - WSL UI - TAKE 2 SEC AND LOOK - FREE FOR WINDOWS.
+https://apps.microsoft.com/detail/9p8548knj2m9?hl=sv-SE&gl=SE
+
+About RockyLinux 10 - https://rockylinux.org - 2026
+
+Rocky Linux is an open-source enterprise operating system
+designed to be 100% bug-for-bug compatible with Red
+Hat Enterprise Linux®. It is under intensive development
+by the community. Rocky Linux rebuilds sources directly
+from RHEL®, so you can bet your best dollar that you'll
+have a super stable experience, no matter the use-case.
+
+About MATE Desktop - https://mate-desktop.org - 2026
+
+The MATE Desktop Environment is the continuation of GNOME 2
+It provides an intuitive and attractive desktop
+environment using traditional metaphors for Linux
+and other Unix-like operating systems. MATE is under
+active development to add support for new technologies
+while preserving a traditional desktop experience
+
+More About WSL - https://github.com/vinberg88/opensuse - https://github.com/vinberg88
+
+------------------------------------------------------
+
+LETS START INSTALL OF ROCKYLINUX 10 AND MATE DESKTOP
+
+DOWNLOAD ROCKYLINUX FOR WSL HERE: https://rockylinux.org/download
+
+PRESS BLUE ICON AND YOU WILL SETUP USER.
+
+------------------------------------------------------
+
+NOW SET PASSWORD FOR ROOT AND USER. CHANGE ADOLF TO YOUT USER.
+
+cd
+sudo passwd adolf
+sudo passwd
+
+Use same password for root and user - easy for Rockylinux 10.3
+
+------------------------------------------------------
+
+Time to start install of RockyLinux 10 and KDE 6 - Copy and paste =]
+
+sudo dnf install dnf-plugins-core -y
+sudo dnf install sudo -y
+sudo dnf install wget -y
+sudo dnf install nano -y
+
+------------------------------------------------------
+
+SETUP FASTER REPOS FOR ROCKYLINUX 10 AND MATE DESKTOP.
+
+sudo nano /etc/dnf/dnf.conf
+
+Add the following line: max_parallel_downloads=15 and fastestmirror=True
+
+Like That..
+
+max_parallel_downloads=15
+fastestmirror=True
+
+------------------------------------------------------
+
+RESTART RockyLinux 10.3 - RESTART RockyLinux 10.3 - RESTART RockyLinux 10.3
+
+------------------------------------------------------
+
+Look so Systemd works for ROCKLINUX 10.
+
+Paste in terminal: sudo nano /etc/wsl.conf
+
+[boot]
+systemd=true
+
+------------------------------------------------------
+
+Repos for Rockylinux 10 so you can install some programs.
+
+sudo dnf config-manager --set-enabled crb
+
+sudo dnf config-manager --enable devel
+
+sudo dnf install epel-release
+sudo /usr/bin/crb enable
+
+sudo dnf install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terrael$releasever' terra-release
+
+sudo dnf install distribution-gpg-keys
+sudo rpmkeys --import /usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-free-el-$(rpm -E %rhel)
+sudo rpmkeys --import /usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-nonfree-el-$(rpm -E %rhel)
+sudo dnf --setopt=localpkg_gpgcheck=1 install  https://mirrors.rpmfusion.org/free/el/rpmfusion-free-release-$(rpm -E %rhel).noarch.rpm https://mirrors.rpmfusion.org/nonfree/el/rpmfusion-nonfree-release-$(rpm -E %rhel).noarch.rpm
+
+------------------------------------------------------
+
+                                      OS: Rocky Linux 10.3 (Red Quartz) x86_64
+          __wgliliiligw_,     
+       _williiiiiiliilililw,          THANKS FOR TESTING MATE AND ROCKYLINUX 10 FOR WSL - 2026 ❤️
+     _%iiiiiilililiiiiiiiiiii_
+   .Qliiiililiiiiiiililililiilm.      Media: Mattias Vinberg - Stockholm / Sweden - 2026
+  _iiiiiliiiiiililiiiiiiiiiiliil,
+ .lililiiilililiiiilililililiiiii,    LINUX DESKTOP: MATE DESKTOP VIA WSL - RockyLinux 10.3
+_liiiiiiliiiiiiiliiiiiF{iiiiiilili,  
+jliililiiilililiiili@`  ~ililiiiiiL   Host: Windows Subsystem for Linux - rocky (3.0.5.0)
+iiiliiiiliiiiiiili>`      ~liililii   
+liliiiliiilililii`         -9liiiil   Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+iiiiiliiliiiiii~             "4lili   
+4ililiiiiilil~|      -w,       )4lf   WM: WSLg WSLg: 1.0.79 - MATE desktop
+-liiiiililiF'       _liig,       )'  
+ )iiiliii@`       _QIililig,          FIND ME ON GITHUB: - https://github.com/vinberg88
+  )iiii>`       .Qliliiiililw        
+   )<>~       .mliiiiiliiiiiil,       OS: Windows 11 Pro for Workstations Insider Preview (26H2) x86_64
+            _gllilililiililii~        
+           giliiiiiiiiiiiiT`          Mail: vinberg@duck.com
+          -^~$ililili@~~'
+                                     Download Rocklinux 10 here: https://rockylinux.org/download
+
+------------------------------------------------------
+
+Paste in terminal - Update RockyLinux 10
+
+sudo dnf upgrade --refresh
+
+------------------------------------------------------
+
+Basic Programs för mate desktop and RockyLinux 10 - Install all.
+
+sudo dnf install git systemd* wget curl bash pipx xorg net-tools dbus-x11 dbus* yum --skip-broken
+sudo dnf install kwin* xorg* --nobest --allowerasing --skip-broken
+sudo dnf install llvm -y
+sudo dnf install sddm* -y --allowerasing --skip-broken --nobest
+
+sudo dnf install systemd* -y --allowerasing --skip-broken --nobest
+sudo dnf install dconf* git wget curl nano bash pipx net-tools dbus-x11 dbus* -y --allowerasing --skip-broken --nobest -y
+sudo dnf install curl git bash librepo pip system -y --allowerasing --skip-broken --nobest -y
+sudo dnf install wget curl net-tools dbus-x11 -y --allowerasing --skip-broken --nobest -y
+sudo dnf group install "System-Tools" --allowerasing --nobest --skip-broken -y
+
+------------------------------------------------------
+
+Install MATE DESKTOP for ROCKYLINUX 10 - 2026
+
+sudo dnf copr enable skip77/MateDesktop-EL10 rhel+epel-10-x86_64
+
+sudo dnf upgrade --refresh
+
+sudo dnf groupinstall "MATE-Desktop"
+
+sudo dnf install mate* -y
+
+sudo echo -e "DESKTOP=MATE\nPREFERRED=mate-session" > sudo /etc/sysconfig/desktop
+
+------------------------------------------------------
+
+Enable SDDM for ROCKYLINUX 10 - copy and paste in terminal.
+
+sudo systemctl enable sddm
+sudo systemctl set-default graphical.target
+
+------------------------------------------------------
+
+Install qt5 and qt6 for RockyLinux 10 and MATE desktop - 2026
+
+Take gtk to when we install MATE desktop for ROCKYLINUX 10.
+
+sudo dnf install qt5* gt6* gtk* -y --allowerasing --nobest --skip-broken
+
+------------------------------------------------------
+
+Install Hyfetch - like Neofetch but more FUN - RockyLinux 10 and MATE desktop
+
+pipx install hyfetch
+pipx ensurepath
+
+Put this in terminal to Test: hyfetch
+
+
+          __wgliliiligw_,                        __wgliliiligw_,                        __wgliliiligw_,
+       _williiiiiiliilililw,                  _williiiiiiliilililw,                  _williiiiiiliilililw,
+     _%iiiiiilililiiiiiiiiiii_              _%iiiiiilililiiiiiiiiiii_              _%iiiiiilililiiiiiiiiiii_
+   .Qliiiililiiiiiiililililiilm.          .Qliiiililiiiiiiililililiilm.          .Qliiiililiiiiiiililililiilm.
+  _iiiiiliiiiiililiiiiiiiiiiliil,        _iiiiiliiiiiililiiiiiiiiiiliil,        _iiiiiliiiiiililiiiiiiiiiiliil,
+ .lililiiilililiiiilililililiiiii,      .lililiiilililiiiilililililiiiii,      .lililiiilililiiiilililililiiiii,
+_liiiiiiliiiiiiiliiiiiF{iiiiiilili,    _liiiiiiliiiiiiiliiiiiF{iiiiiilili,    _liiiiiiliiiiiiiliiiiiF{iiiiiilili,
+jliililiiilililiiili@`  ~ililiiiiiL    jliililiiilililiiili@`  ~ililiiiiiL    jliililiiilililiiili@`  ~ililiiiiiL
+iiiliiiiliiiiiiili>`      ~liililii    iiiliiiiliiiiiiili>`      ~liililii    iiiliiiiliiiiiiili>`      ~liililii
+liliiiliiilililii`         -9liiiil    liliiiliiilililii`         -9liiiil    liliiiliiilililii`         -9liiiil
+iiiiiliiliiiiii~             "4lili    iiiiiliiliiiiii~             "4lili    iiiiiliiliiiiii~             "4lili
+4ililiiiiilil~|      -w,       )4lf    4ililiiiiilil~|      -w,       )4lf    4ililiiiiilil~|      -w,       )4lf
+-liiiiililiF'       _liig,       )'    -liiiiililiF'       _liig,       )'    -liiiiililiF'       _liig,       )'
+ )iiiliii@`       _QIililig,            )iiiliii@`       _QIililig,            )iiiliii@`       _QIililig,
+  )iiii>`       .Qliliiiililw            )iiii>`       .Qliliiiililw            )iiii>`       .Qliliiiililw
+   )<>~       .mliiiiiliiiiiil,           )<>~       .mliiiiiliiiiiil,           )<>~       .mliiiiiliiiiiil,
+            _gllilililiililii~                     _gllilililiililii~                     _gllilililiililii~
+           giliiiiiiiiiiiiT`                      giliiiiiiiiiiiiT`                      giliiiiiiiiiiiiT`
+          -^~$ililili@~~'                        -^~$ililili@~~'                        -^~$ililili@~~'
+
+OS: Rocky Linux 10.3 (Red Quartz) x86_64
+
+Host: Windows Subsystem for Linux - rocky (3.0.5.0)
+
+Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+
+WM: WSLg WSLg: 1.0.79 - MATE desktop
+
+Architecture: x86_64
+Built: 2026-07-28 - TIME 17:27 - STOCKHOLM - SWEDEN - 2026
+OS: Microsoft Azure Linux 3.0
+wslg:            6942bb534b537302a7a22617261d9274db3cfa37
+DirectX-Headers: v1.608.0iiiil,
+FreeRDP:         c4030980b29322a9cb2190711a5fadeeeb8b6a33
+mesa:            23.1.0iiiT`
+pulseaudio:      c33051f2296af748ac5cd13e51abfac4d129e4c7
+weston:          a7e35fdab455dce5774b43b8aff682f748307e31
+(Wayland)
+
+Windows 11 Pro Insider Preview (26H2) x86_64
+
+------------------------------------------------------
+
+Install Chromium Browser for RockyLinux 10 and MATE desktop
+
+sudo dnf install chromium -y
+
+------------------------------------------------------
+
+Install CODE Visual studio code - 2026 - Microsoft - RockyLinux 10
+
+wget https://www.knulla.org/scripts/code-1.95.3-1731513157.el8.x86_64.rpm
+sudo dnf install ./code-1.95.3-1731513157.el8.x86_64.rpm -y
+
+------------------------------------------------------
+
+Listen to sounds -- Blanket -- RockyLinux 10 - KDE 6 - 2026
+
+wget https://www.swehub.com/blanket/blanket-0.8.0-1.noarch.rpm
+sudo dnf install ./blanket-0.8.0-1.noarch.rpm -y
+
+------------------------------------------------------
+
+Install Gimp for RockyLinux 10 via flatpak.
+
+Copy and paste: sudo dnf install flatpak* -y --skip-broken --nobest
+
+Copy and paste: sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+
+Copy and paste: sudo flatpak install flathub org.gimp.GIMP
+
+------------------------------------------------------
+
+Install LibreOffice for RockyLinux 10 via flatpak.
+
+Copy and paste: sudo flatpak install flathub org.libreoffice.LibreOffice
+
+------------------------------------------------------
+
+                                      OS: Rocky Linux 10.3 (Red Quartz) x86_64
+          __wgliliiligw_,     
+       _williiiiiiliilililw,          THANKS FOR TESTING MATE AND ROCKYLINUX 10 FOR WSL - 2026 ❤️
+     _%iiiiiilililiiiiiiiiiii_
+   .Qliiiililiiiiiiililililiilm.      Media: Mattias Vinberg - Stockholm / Sweden - 2026
+  _iiiiiliiiiiililiiiiiiiiiiliil,
+ .lililiiilililiiiilililililiiiii,    LINUX DESKTOP: MATE DESKTOP VIA WSL - RockyLinux 10.3
+_liiiiiiliiiiiiiliiiiiF{iiiiiilili,  
+jliililiiilililiiili@`  ~ililiiiiiL   Host: Windows Subsystem for Linux - rocky (3.0.5.0)
+iiiliiiiliiiiiiili>`      ~liililii   
+liliiiliiilililii`         -9liiiil   Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+iiiiiliiliiiiii~             "4lili   
+4ililiiiiilil~|      -w,       )4lf   WM: WSLg WSLg: 1.0.79 - MATE desktop
+-liiiiililiF'       _liig,       )'  
+ )iiiliii@`       _QIililig,          FIND ME ON GITHUB: - https://github.com/vinberg88
+  )iiii>`       .Qliliiiililw        
+   )<>~       .mliiiiiliiiiiil,       OS: Windows 11 Pro for Workstations Insider Preview (26H2) x86_64
+            _gllilililiililii~        
+           giliiiiiiiiiiiiT`          Mail: vinberg@duck.com
+          -^~$ililili@~~'
+                                     Download Rocklinux 10 here: https://rockylinux.org/download
+
+------------------------------------------------------
+
+Install some more programs for MATE and RockyLinux 10 - 2026 - SWEDEN 
+
+sudo dnf install -y ffmpeg* dconf-editor xhost procps bind-utils iproute iputils nmap-ncat --allowerasing --skip-broken
+
+------------------------------------------------------
+
+Copy and Paste in terminal for RockyLinux 10
+
+xdg-user-dirs-update
+sudo ln -fs /usr/lib/systemd/system/graphical.target /etc/systemd/system/default.target
+
+------------------------------------------------------
+
+Paste this one time in Console - RockyLinux 10
+
+sudo mkdir /run/user/1000 && sudo chmod 700 /run/user/1000 && sudo chown $(whoami): /run/user/1000
+
+------------------------------------------------------
+
+RockyLinux 10 and MATE DESKTOP - 2026
+
+Type this in terminal and put your username there: sudo loginctl enable-linger adolf
+
+------------------------------------------------------
+
+Install some more programs for MATE and RockyLinux 10
+
+sudo dnf install dconf-editor curl wget git bash* zeal* librepo* -y
+
+------------------------------------------------------
+
+Fix IP problem for X410. Cant find screen problem for MATE desktop.
+
+OPEN POWERSHELL AND TYPE: ipconfig
+
+NOTE - Importent to look for ip. Last lines are IP-numbers for WSL and Xserver.
+
+SAVE IP ADRESS FOR LATER USE: 172.26.64.1
+
+GO BACK TO RockyLinux 10 AND COPY AND PASTE THIS IN TERMINAL.
+
+sudo systemctl unmask systemd-resolved.service
+sudo systemctl enable systemd-resolved.service
+
+sudo ls -l /etc/resolv.conf
+sudo mv /etc/resolv.conf /tmp/resolv.conf.bak
+sudo nano /etc/resolv.conf
+
+nameserver 172.26.64.1 <-- put your ip-adress here and add nameserver via terminal.
+
+sudo chattr +i /etc/resolv.conf
+sudo systemctl restart systemd-resolved
+sudo cat /etc/resolv.conf
+
+
+DONE - Problems fixed for Xserver and RockyLinux 10.3 - 2026
+
+------------------------------------------------------
+
+Make small script for RockYlinux 10 and MATE DESKTOP.
+
+In terminal type: sudo nano ~/.bash_RockyLinux_desktop
+
+Paste this small script in terminal and save and quit nano.
+
+export XDG_SESSION_TYPE=x11
+export XDG_SESSION_CLASS=user
+export GDK_BACKEND=x11
+
+export LIBGL_ALWAYS_SOFTWARE=1
+
+------------------------------------------------------
+
+Restart LINUX - Restart RockyLinux 10 - Restart LINUX - Restart RockyLinux 10.3
+
+------------------------------------------------------
+
+         Time to start MATE desktop via RockyLinux 10 - 2026
+
+
+NOTE - FIRST START X410 THEN YOU START RockyLinux 10 VIA TERMINAL.
+
+
+Copy and paste in Terminal: export DISPLAY=$(cat /etc/resolv.conf | grep nameserver | awk '{print $2; exit;}'):0.0
+
+Copy and paste in Terminal: . ~/.bash_RockyLinux_desktop
+
+Copy and paste in Terminal: mate-session
+
+------------------------------------------------------
+
+Regards Mattias Vinberg - Sweden - Linux - Micrsoft - MATE DESKTOP - Rockylinux 10 - WSL - 2026
+
+
+                                      OS: Rocky Linux 10.3 (Red Quartz) x86_64
+          __wgliliiligw_,     
+       _williiiiiiliilililw,          THANKS FOR TESTING MATE AND ROCKYLINUX 10 FOR WSL - 2026 ❤️
+     _%iiiiiilililiiiiiiiiiii_
+   .Qliiiililiiiiiiililililiilm.      Media: Mattias Vinberg - Stockholm / Sweden - 2026
+  _iiiiiliiiiiililiiiiiiiiiiliil,
+ .lililiiilililiiiilililililiiiii,    LINUX DESKTOP: MATE DESKTOP VIA WSL - RockyLinux 10.3
+_liiiiiiliiiiiiiliiiiiF{iiiiiilili,  
+jliililiiilililiiili@`  ~ililiiiiiL   Host: Windows Subsystem for Linux - rocky (3.0.5.0)
+iiiliiiiliiiiiiili>`      ~liililii   
+liliiiliiilililii`         -9liiiil   Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+iiiiiliiliiiiii~             "4lili   
+4ililiiiiilil~|      -w,       )4lf   WM: WSLg WSLg: 1.0.79 - MATE desktop
+-liiiiililiF'       _liig,       )'  
+ )iiiliii@`       _QIililig,          FIND ME ON GITHUB: - https://github.com/vinberg88
+  )iiii>`       .Qliliiiililw        
+   )<>~       .mliiiiiliiiiiil,       OS: Windows 11 Pro for Workstations Insider Preview (26H2) x86_64
+            _gllilililiililii~        
+           giliiiiiiiiiiiiT`          Mail: vinberg@duck.com
+          -^~$ililili@~~'
+                                     Download Rocklinux 10 here: https://rockylinux.org/download
+
+
+Rocky Linux 10 is the registered trademark of the Rocky Enterprise. 
+Software Foundation in the U.S. and other countries. Linux® is
+the registered trademark of Linus Torvalds in the U.S. and other
+countries. Red Hat Enterprise Linux, RHEL and CentOS are trademarks 
+or registered trademarks of Red Hat, Inc. or its subsidiaries in the
+US and other countries. We are not affiliated with, endorsed
+by or sponsored by Red Hat, Inc.
+
+------------------------------------------------------
