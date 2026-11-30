@@ -1,7 +1,7 @@
 Rockylinux 10 and MATE desktop - WSL - How to install Rockylinux and Mate via Windows - X410 - WSL - Linux - 2026
 
 How to install MATE desktop via Rockylinux 10 for WSL - TEXT via GiThub
-Comming Sone...
+https://github.com/vinberg88/rockylinux/blob/main/RockyLinux10-MATE.txt
 
 How to install MATE desktop via Rockylinux 10 for WSL - MOVIE via YouTUBE
 https://www.youtube.com/watch?v=Rw1lVRoAR7s
