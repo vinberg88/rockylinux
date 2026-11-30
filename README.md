@@ -15,8 +15,7 @@ RockyLINUX 10.3 and MATGE Deskop for WSL.
 
 MATE desktop via Rockylinux - https://github.com/vinberg88/rockylinux/blob/main/RockyLinux10-MATE.txt
 
-How to install MATE desktop via Rockylinux 10 for WSL - MOVIE via YouTUBE
-Comming Sone...
+Install MATE desktop via Rockylinux 10 - MOVIE via YouTUBE - https://www.youtube.com/watch?v=Rw1lVRoAR7s
 
 <p align="center">
 <a href="https://github.com/vinberg88/rockylinux/blob/main/RockyLinux10-MATE.txt">
